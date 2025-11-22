@@ -27,11 +27,19 @@ class JarviwikiClient(BaseClient):
         response = self._get("api.php", params=default_params)
         return response.json()
 
-    def get_page_content(self, title: str) -> Dict[str, Any]:
+    def get_page_content(self, title: str, **kwargs) -> Dict[str, Any]:
         """
         Get content of a specific page.
+        Can pass additional params like rvstart, rvend, rvlimit.
         """
-        params = {"prop": "revisions", "titles": title, "rvprop": "content"}
+        # Default props; if kwargs has rvprop, it will override this update,
+        # but usually we want content + meta.
+        params = {
+            "prop": "revisions",
+            "titles": title,
+            "rvprop": "content|timestamp|user|ids",
+        }
+        params.update(kwargs)
         return self.query(params)
 
     def search(self, search_term: str) -> Dict[str, Any]:

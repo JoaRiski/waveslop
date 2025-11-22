@@ -10,8 +10,8 @@ class PaikkatietohakemistoClient(BaseClient):
     """
 
     # Based on integrations.md, verify base path. Typically /csw or similar.
-    # Assuming {catalog}/csw based on notes.
-    BASE_URL = "https://www.paikkatietohakemisto.fi/"
+    # Found via probe: https://www.paikkatietohakemisto.fi/geonetwork/srv/eng/csw
+    BASE_URL = "https://www.paikkatietohakemisto.fi/geonetwork/srv/eng/"
 
     def __init__(self):
         super().__init__(base_url=self.BASE_URL)

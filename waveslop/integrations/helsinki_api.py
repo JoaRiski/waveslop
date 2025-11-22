@@ -20,6 +20,9 @@ class HelsinkiApiClient(BaseClient):
         """
         Fetch data from a specific API path under api.hel.fi.
 
+        For LinkedEvents (linkedevents/v1/event/), use 'start' and 'end' params for historical data.
+        Example: params={"start": "2025-07-21", "end": "2025-07-28"}
+
         Args:
             path: Endpoint path (e.g., 'linkedevents/v1/event/')
             params: Query parameters

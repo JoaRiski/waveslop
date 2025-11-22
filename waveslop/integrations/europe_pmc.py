@@ -23,6 +23,9 @@ class EuropePmcClient(BaseClient):
     ) -> Dict[str, Any]:
         """
         Search for publications.
+
+        To fetch historical data, include date filters in the query string.
+        Example: query="cyanobacteria AND FIRST_PDATE:[2025-07-01 TO 2025-07-31]"
         """
         params = {
             "query": query,

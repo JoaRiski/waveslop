@@ -17,6 +17,9 @@ class CrossrefClient(BaseClient):
     def search_works(self, query: str, rows: int = 20, **kwargs) -> Dict[str, Any]:
         """
         Search for works (publications).
+
+        To fetch historical data, use the 'filter' parameter.
+        Example: filter="from-pub-date:2025-07-01,until-pub-date:2025-07-31"
         """
         params = {"query": query, "rows": rows}
         if self.mailto:

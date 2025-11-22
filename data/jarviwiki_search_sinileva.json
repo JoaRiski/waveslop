@@ -1,0 +1,46 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "searchinfo": {
+      "totalhits": 4
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Lappajärvi (47.031.1.001)/Sinilevä",
+        "pageid": 287387,
+        "size": 57,
+        "wordcount": 5,
+        "snippet": "",
+        "timestamp": "2022-07-04T13:51:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Leppälammi (35.374.1.003)/Sinilevä",
+        "pageid": 295496,
+        "size": 125,
+        "wordcount": 8,
+        "snippet": "",
+        "timestamp": "2024-06-30T09:19:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ruuhijärvi (14.162.1.001)/Sinilevä",
+        "pageid": 297715,
+        "size": 50,
+        "wordcount": 4,
+        "snippet": "",
+        "timestamp": "2024-09-10T16:23:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hakkenpää - Tuulvesi/Fiskori, sinilevä",
+        "pageid": 281475,
+        "size": 222,
+        "wordcount": 15,
+        "snippet": "",
+        "timestamp": "2025-08-21T14:18:08Z"
+      }
+    ]
+  }
+}

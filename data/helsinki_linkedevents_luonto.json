@@ -1,0 +1,1237 @@
+{
+  "meta": {
+    "count": 203,
+    "next": "https://api.hel.fi/linkedevents/v1/event/?end=2025-07-31&page=2&page_size=10&start=2025-07-01&text=luonto",
+    "previous": null
+  },
+  "data": [
+    {
+      "id": "helsinki:aglpfbxdpa",
+      "has_user_editable_resources": true,
+      "location": {
+        "@id": "https://api.hel.fi/linkedevents/v1/place/tprek:21106/"
+      },
+      "keywords": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p13084/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p5121/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p5454/"
+        }
+      ],
+      "registration": null,
+      "super_event": null,
+      "event_status": "EventScheduled",
+      "type_id": "General",
+      "external_links": [],
+      "offers": [
+        {
+          "is_free": false,
+          "offer_price_groups": [],
+          "info_url": {
+            "fi": "https://www.helsinki.fi/fi/luomus/yleisokohteet/luonnontieteellinen-museo",
+            "sv": "https://www.helsinki.fi/sv/luomus/besok-oss/naturhistoriska-museet",
+            "en": "https://www.helsinki.fi/en/luomus/visit-us/natural-history-museum"
+          },
+          "price": {
+            "fi": "7-20€",
+            "sv": "7-20€",
+            "en": "7-20€"
+          },
+          "description": {
+            "fi": "",
+            "sv": "",
+            "en": ""
+          }
+        }
+      ],
+      "data_source": "helsinki",
+      "publisher": "ytj:0586977-6",
+      "sub_events": [],
+      "images": [
+        {
+          "id": 43571,
+          "has_user_editable_resources": true,
+          "license": "event_only",
+          "license_url": "",
+          "created_time": "2018-04-20T10:27:49.724960Z",
+          "last_modified_time": "2022-06-21T10:37:02.538240Z",
+          "name": "Luonnontieteellinen museo",
+          "url": "https://api.hel.fi/linkedevents/media/images/Luonnontieteellinen-museo_L.jpg",
+          "cropping": "504,0,1416,912",
+          "photographer_name": "Helsinki Partners / Helsingin yliopisto (c) Pinja Näkki",
+          "alt_text": "Luonnontieteellinen museo ulkoapäin",
+          "data_source": "helsinki",
+          "publisher": "ytj:0586977-6",
+          "@id": "https://api.hel.fi/linkedevents/v1/image/43571/",
+          "@context": "http://schema.org",
+          "@type": "ImageObject"
+        }
+      ],
+      "videos": [],
+      "in_language": [],
+      "audience": [],
+      "created_time": "2025-05-21T11:07:28.551412Z",
+      "last_modified_time": "2025-09-12T07:12:05.103981Z",
+      "date_published": null,
+      "start_time": "2025-06-05T07:00:00Z",
+      "end_time": "2026-04-05T13:00:00Z",
+      "custom_data": null,
+      "environmental_certificate": "",
+      "environment": "in",
+      "audience_min_age": null,
+      "audience_max_age": null,
+      "super_event_type": null,
+      "deleted": false,
+      "maximum_attendee_capacity": 10000,
+      "minimum_attendee_capacity": null,
+      "enrolment_start_time": null,
+      "enrolment_end_time": null,
+      "local": false,
+      "replaced_by": null,
+      "provider_contact_info": null,
+      "short_description": {
+        "fi": "Luonnontilainen metsä on Suomessa harvinaisuus ja monelle tuntematon. Luonnontieteellisen museon uusi näyttely vie tutustumaan metsään",
+        "sv": "Urskogen är en sällsynthet i Finland och för många obekant. Fotokonstnärerna Ritva Kovalainen och Sanni Seppo skildrar i Skogen som hem urskogarnas rika liv",
+        "en": "Photographic artists Ritva Kovalainen and Sanni Seppo explore the rich life of natural forests in the Forest Home exhibition"
+      },
+      "info_url": {
+        "fi": "https://www.helsinki.fi/fi/luomus/tietoa-meista/uutiset/kotina-metsa-nayttely-tuo-luonnonmetsan-keskelle-helsinkia",
+        "sv": "https://www.helsinki.fi/sv/luomus/nyheter/skogen-som-hem-utstallningen-som-urskogen-till-helsingfors",
+        "en": "https://www.helsinki.fi/en/luomus/about-us/news-and-events/forest-home-exhibition-brings-natural-forest-heart-helsinki"
+      },
+      "name": {
+        "fi": "Kotina metsä – Luonnonmetsän äärellä Helsingissä",
+        "sv": "Skogen som hem",
+        "en": "Forest Home – Natural Forests in Helsinki"
+      },
+      "location_extra_info": {
+        "fi": "",
+        "sv": "",
+        "en": ""
+      },
+      "provider": {
+        "fi": "Luonnontieteellinen museo",
+        "sv": "Naturhistoriska museet",
+        "en": "Finnish Museum of Natural History"
+      },
+      "description": {
+        "fi": "<p>Luonnontilainen metsä on Suomessa harvinaisuus ja monelle tuntematon. Luonnontieteellisen museon uusi näyttely vie tutustumaan metsään valokuvien, videoteosten sekä kokoelmanäytteiden välityksellä.</p><p>Valokuvataiteilijat&nbsp;Ritva Kovalainen ja&nbsp;Sanni Seppo kuvaavat Kotina metsä -näyttelyssä luonnonmetsien rikasta elämää: erilaisia elinympäristöjä ja elämän muotoja, mutta myös metsien hupenemista ja siihen liittyvää luontokatoa.&nbsp;</p><p>Kotina metsä -näyttelyssä&nbsp;metsää tarkastellaan ekologisena kokonaisuutena – ja elämän ylläpitäjänä.</p><p>Näyttely hyödyntää monipuolisesti luonnontieteellisiä kokoelmia ja esillä on erityisesti vähän tunnettuja, mutta merkittäviä luonnonmetsän indikaattorilajeja.</p><p>Metsien voimaperäisen käytön takia useat ennen yleiset lajit ovat muuttuneet korvaamattomiksi aarteiksi.&nbsp;</p><p>Näyttelyn suunnittelussa on otettu huomioon erityisesti lapset ja nuoret, jotka muodostavat merkittävän osan museon yleisöstä.</p><p>&nbsp;</p><p>Luonnontieteellinen museo</p><p>5.6.2025-5.4.2026</p><p>Sisäänpääsy 7-20€</p>",
+        "sv": "<p>Urskogen är en sällsynthet i Finland och för många obekant. Fotokonstnärerna Ritva Kovalainen och Sanni Seppo skildrar i Skogen som hem urskogarnas rika liv: olika livsmiljöer och livsformer, men också skogarnas minskning och den biologiska mångfald som går förlorad.&nbsp;</p><p>Utställningen tar besökaren med in i skogen genom fotografier, videokonst och föremål ur museets samlingar.&nbsp;<br><br>I&nbsp;Skogen som hem&nbsp;betraktas skogen som en ekologisk helhet och som livets upprätthållare. Utställningen använder naturvetenskapliga samlingar på ett mångsidigt sätt och lyfter fram mindre kända men viktiga indikatorarter för urskog.</p><p>På grund av det intensiva skogsbruket har flera arter som tidigare var vanliga blivit ovärderliga skatter. Utställningen förenar visuellt uttryck, vetenskaplig kunskap och insikt – och är utformad för att beröra besökare i alla åldrar.</p><p>&nbsp;</p><p>Naturhistoriska museet</p><p>5.6.2025-5.4.202</p><p>Inträde 7-20€</p>",
+        "en": "<p>Photographic artists Ritva Kovalainen and Sanni Seppo explore the rich life of natural forests in the Forest Home exhibition – from diverse habitats and life forms to the ongoing loss of forest ecosystems and biodiversity.</p><p>In Forest Home, the forest is presented as an ecological whole – and as a foundation for life. The exhibition makes extensive use of scientific collections, highlighting lesser-known but ecologically important indicator species of natural forests.&nbsp;</p><p>Due to intensive forestry practices, many formerly common species have become irreplaceable treasures.</p><p>Forest Home brings together visual art, scientific insight and environmental reflection – and is designed to resonate with visitors of all ages.</p><p>&nbsp;</p><p>Natural History Museum</p><p>5.6.2025-5.4.2026</p><p>Admission fee 7-20€</p>"
+      },
+      "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglpfbxdpa/",
+      "@context": "http://schema.org",
+      "@type": "Event/LinkedEvent"
+    },
+    {
+      "id": "helsinki:aglye2gyxq",
+      "has_user_editable_resources": true,
+      "location": {
+        "@id": "https://api.hel.fi/linkedevents/v1/place/tprek:68254/"
+      },
+      "keywords": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p10217/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p5121/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p1278/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p1947/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p360/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p10727/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p8368/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p2739/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/kulke:732/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p1808/"
+        }
+      ],
+      "registration": null,
+      "super_event": null,
+      "event_status": "EventScheduled",
+      "type_id": "General",
+      "external_links": [
+        {
+          "name": "extlink_instagram",
+          "link": "https://www.instagram.com/kulttuurilabra/",
+          "language": "fi"
+        }
+      ],
+      "offers": [
+        {
+          "is_free": true,
+          "offer_price_groups": [],
+          "info_url": {
+            "fi": ""
+          },
+          "price": null,
+          "description": null
+        }
+      ],
+      "data_source": "helsinki",
+      "publisher": "ahjo:u48040030",
+      "sub_events": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglye2fuhm/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglye2fxu4/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglye2fzqm/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglye2f5la/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglye2ga4u/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglye2gc3e/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglye2geyi/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglye2ggr4/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglye2gin4/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglye2gkku/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglye2gmhq/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglye2goee/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmjz2xsym/"
+        }
+      ],
+      "images": [
+        {
+          "id": 154976,
+          "has_user_editable_resources": true,
+          "license": "cc_by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "created_time": "2025-06-18T09:37:11.762080Z",
+          "last_modified_time": "2025-06-18T09:39:47.113241Z",
+          "name": "Kaksi luontoa näyttelyn juliste",
+          "url": "https://api.hel.fi/linkedevents/media/images/339e37b0-f65f-4147-be42-860d8e036a56.jpg",
+          "cropping": "160,0,798,639",
+          "photographer_name": "",
+          "alt_text": "Kaksi luontoa näyttelyn juliste",
+          "data_source": "helsinki",
+          "publisher": "ahjo:u48040030",
+          "@id": "https://api.hel.fi/linkedevents/v1/image/154976/",
+          "@context": "http://schema.org",
+          "@type": "ImageObject"
+        }
+      ],
+      "videos": [],
+      "in_language": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/language/fi/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/language/en/"
+        }
+      ],
+      "audience": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p4354/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p11617/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p2433/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p16486/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p5590/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p6165/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p13050/"
+        }
+      ],
+      "created_time": "2025-06-18T09:39:58.792186Z",
+      "last_modified_time": "2025-08-12T06:20:19.830045Z",
+      "date_published": null,
+      "start_time": "2025-06-23T14:00:00Z",
+      "end_time": "2025-09-29T17:00:00Z",
+      "custom_data": null,
+      "environmental_certificate": "",
+      "environment": "in",
+      "audience_min_age": null,
+      "audience_max_age": null,
+      "super_event_type": "recurring",
+      "deleted": false,
+      "maximum_attendee_capacity": 40,
+      "minimum_attendee_capacity": null,
+      "enrolment_start_time": null,
+      "enrolment_end_time": null,
+      "local": false,
+      "replaced_by": null,
+      "provider_contact_info": null,
+      "short_description": {
+        "fi": "Rosa Kumar Saarisen ja Liinu Sallin näyttelyn avajaiset Kulttuurilabralla 23. ja 25.6 klo 17-19. "
+      },
+      "info_url": {
+        "fi": "https://nuorten.hel.fi/nuorisotalot/kulttuurilabra/"
+      },
+      "name": {
+        "fi": "Kaksi luontoa -näyttely Kulttuurilabralla"
+      },
+      "location_extra_info": {
+        "fi": ""
+      },
+      "provider": {
+        "fi": ""
+      },
+      "description": {
+        "fi": "<p>Kesäkuun ajan Kulttuurilabralla työskenteli kaksi nuorta taiteentekijää Helsingin kaupungin palkkaamana. Kuukauden aikana valmistuneet teokset ovat nähtävissä Kulttuurilabralla avajaisten jälkeen myös Taiteiden yönä 14.8 klo 17-19, Roihuvuoren kyläjuhlilla 30.8 klo 13-16 sekä 1.9 - 29.9. Kulttuurilabran nuorten gallerian aukioloaikoina maanantaisin ja torstaisin klo 17-20.&nbsp;</p><p>Tervetuloa kokemaan teokset!&nbsp;</p>"
+      },
+      "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglye2gyxq/",
+      "@context": "http://schema.org",
+      "@type": "Event/LinkedEvent"
+    },
+    {
+      "id": "helsinki:agmbfa62zy",
+      "has_user_editable_resources": true,
+      "location": {
+        "@id": "https://api.hel.fi/linkedevents/v1/place/tprek:21355/"
+      },
+      "keywords": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p360/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p2625/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p17654/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p11918/"
+        }
+      ],
+      "registration": null,
+      "super_event": null,
+      "event_status": "EventScheduled",
+      "type_id": "General",
+      "external_links": [
+        {
+          "name": "extlink_instagram",
+          "link": "https://www.instagram.com/alppipuistoshakes/",
+          "language": "fi"
+        }
+      ],
+      "offers": [
+        {
+          "is_free": true,
+          "offer_price_groups": [],
+          "info_url": {
+            "fi": ""
+          },
+          "price": null,
+          "description": null
+        }
+      ],
+      "data_source": "helsinki",
+      "publisher": "others",
+      "sub_events": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmbfa6guy/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmbfa6kb4/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmbfa6nd4/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmbfa6sti/"
+        }
+      ],
+      "images": [
+        {
+          "id": 156028,
+          "has_user_editable_resources": true,
+          "license": "cc_by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "created_time": "2025-07-16T09:09:28.945615Z",
+          "last_modified_time": "2025-07-16T09:14:41.824377Z",
+          "name": "AlppipuistosShakesMyrskyArielinChains.png",
+          "url": "https://api.hel.fi/linkedevents/media/images/AlppipuistosShakesMyrskyArielinChains_8dZMYZr.png",
+          "cropping": "221,0,1107,886",
+          "photographer_name": "Alppipuisto Shakes työryhmä",
+          "alt_text": "Kolme nuorta näyttelijää katsoo intensiivisesti kameraan yllään renessanssihenkiset valkoiset kaulukset. Heidän ilmeensä on vakavan enteilevä. Taustalla näkyy ulkoilmateatterin istuimia.",
+          "data_source": "helsinki",
+          "publisher": null,
+          "@id": "https://api.hel.fi/linkedevents/v1/image/156028/",
+          "@context": "http://schema.org",
+          "@type": "ImageObject"
+        }
+      ],
+      "videos": [],
+      "in_language": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/language/fi/"
+        }
+      ],
+      "audience": [],
+      "created_time": "2025-07-16T09:14:47.933910Z",
+      "last_modified_time": "2025-07-30T06:25:40.714883Z",
+      "date_published": null,
+      "start_time": "2025-07-29T15:00:00Z",
+      "end_time": "2025-08-01T16:00:00Z",
+      "custom_data": null,
+      "environmental_certificate": "",
+      "environment": "out",
+      "audience_min_age": null,
+      "audience_max_age": null,
+      "super_event_type": "recurring",
+      "deleted": false,
+      "maximum_attendee_capacity": 30,
+      "minimum_attendee_capacity": null,
+      "enrolment_start_time": null,
+      "enrolment_end_time": null,
+      "local": false,
+      "replaced_by": null,
+      "provider_contact_info": null,
+      "short_description": {
+        "fi": "Kalliolainen mukaelma Shakespeare in the Park -konseptista. Maagisessa kesäteatterikeitoksessa klassinen näytelmäteksti kohtaa nykypäivän!"
+      },
+      "info_url": {
+        "fi": "https://www.instagram.com/alppipuistoshakes/"
+      },
+      "name": {
+        "fi": "Alppipuisto Shakes: Myrsky – Ariel in Chains"
+      },
+      "location_extra_info": {
+        "fi": "Amfiteatteri"
+      },
+      "provider": {
+        "fi": "Alppipuisto Shakes"
+      },
+      "description": {
+        "fi": "<p>Uudenlaista kesäteatteria Alppipuiston amfissa:</p><p>Tämä on kutsu lumotulle saarelle – ilmanhenki Arielin johdolla.</p><p>Ariel in Chains on Shakespearen Myrsky-näytelmän kiihkeä tihentymä, jossa alistetut henkiolennot puhalletaan vihdoin tapahtumien keskiöön! Lumotun saaren henkiolentojen voiman avulla Prospero loihtii näytelmän, joka saa haaksirikkoutuneet kuninkaalliset katumaan tekemiään vääryyksiä.</p><p>Klassisen näytelmätekstin ja nykypäivän kohtaamisesta syntyy maaginen kesäteatterikeitos, jota hämmennetään yhdessä yleisön kanssa – kalliolaisella twistillä.</p><p>Alppipuisto Shakes on kalliolainen mukaelma amerikkalaisesta Shakespeare in the Park -konseptista. Monivuotisen hankkeen tavoitteena on luoda jokakesäinen perinne: yksi Shakespearen näytelmä, pääsymaksutta, Alppipuiston amfiteatterissa.</p><p>&nbsp;</p><p>&nbsp;</p><p>Näyttämöllä: Vilma Sippola, Miika Suonperä, Kheba Touray</p><p>Ohjaus: Hannes Mikkelsson</p><p>Alkuperäisteksti: William Shakespeare – The Tempest</p><p>Sovitus: Matti Rossin ja Paavo Cajanderin suomenkielisten käännösten pohjalta sovittanut Hannes Mikkelsson</p><p>Esitys- ja tekijänoikeuksia valvoo Näytelmäkulma – Nordic Drama Corner Oy</p><p>Tuotanto: Milla Jarko</p><p>Alppipuisto Shakes -konsepti: Hannes Mikkelsson ja Milla Jarko&nbsp;&nbsp;</p><p>Teosta ovat tukeneet: Helsingin kaupunki, Taiteen edistämiskeskus Uusimaa sekä Tanssiteatteri Raatikko</p><p>&nbsp;</p><p>ESITYKSET</p><p>29.7. / 30.7. / 31.7. / 1.8. klo 18.00.&nbsp;&nbsp;</p><p>Alppipuisto, amfiteatteri</p><p>&nbsp;</p><p>Vapaa pääsy, ei ennakkoilmoittautumista.</p><p>Esityksen kesto on noin yksi tunti.</p><p>&nbsp;</p><p>Esitys on suomenkielinen.</p><p>&nbsp;</p><p>Huom! Katsomo ei ole katettu, joten esitys peruuntuu sadesäällä.</p><p>Seuraa Alppipuisto Shakesia Instagramissa @alppipuistoshakes, niin pysyt ajan tasalla!</p>"
+      },
+      "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmbfa62zy/",
+      "@context": "http://schema.org",
+      "@type": "Event/LinkedEvent"
+    },
+    {
+      "id": "helsinki:agmbfa6nd4",
+      "has_user_editable_resources": true,
+      "location": {
+        "@id": "https://api.hel.fi/linkedevents/v1/place/tprek:21355/"
+      },
+      "keywords": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p360/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p17654/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p2625/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p11918/"
+        }
+      ],
+      "registration": null,
+      "super_event": {
+        "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmbfa62zy/"
+      },
+      "event_status": "EventScheduled",
+      "type_id": "General",
+      "external_links": [
+        {
+          "name": "extlink_instagram",
+          "link": "https://www.instagram.com/alppipuistoshakes/",
+          "language": "fi"
+        }
+      ],
+      "offers": [
+        {
+          "is_free": true,
+          "offer_price_groups": [],
+          "info_url": {
+            "fi": ""
+          },
+          "price": null,
+          "description": null
+        }
+      ],
+      "data_source": "helsinki",
+      "publisher": "others",
+      "sub_events": [],
+      "images": [
+        {
+          "id": 156028,
+          "has_user_editable_resources": true,
+          "license": "cc_by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "created_time": "2025-07-16T09:09:28.945615Z",
+          "last_modified_time": "2025-07-16T09:14:41.824377Z",
+          "name": "AlppipuistosShakesMyrskyArielinChains.png",
+          "url": "https://api.hel.fi/linkedevents/media/images/AlppipuistosShakesMyrskyArielinChains_8dZMYZr.png",
+          "cropping": "221,0,1107,886",
+          "photographer_name": "Alppipuisto Shakes työryhmä",
+          "alt_text": "Kolme nuorta näyttelijää katsoo intensiivisesti kameraan yllään renessanssihenkiset valkoiset kaulukset. Heidän ilmeensä on vakavan enteilevä. Taustalla näkyy ulkoilmateatterin istuimia.",
+          "data_source": "helsinki",
+          "publisher": null,
+          "@id": "https://api.hel.fi/linkedevents/v1/image/156028/",
+          "@context": "http://schema.org",
+          "@type": "ImageObject"
+        }
+      ],
+      "videos": [],
+      "in_language": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/language/fi/"
+        }
+      ],
+      "audience": [],
+      "created_time": "2025-07-16T09:14:44.404162Z",
+      "last_modified_time": "2025-07-30T06:25:39.358685Z",
+      "date_published": null,
+      "start_time": "2025-07-31T15:00:00Z",
+      "end_time": "2025-07-31T16:00:00Z",
+      "custom_data": null,
+      "environmental_certificate": "",
+      "environment": "out",
+      "audience_min_age": null,
+      "audience_max_age": null,
+      "super_event_type": null,
+      "deleted": false,
+      "maximum_attendee_capacity": 30,
+      "minimum_attendee_capacity": null,
+      "enrolment_start_time": null,
+      "enrolment_end_time": null,
+      "local": false,
+      "replaced_by": null,
+      "provider_contact_info": null,
+      "short_description": {
+        "fi": "Kalliolainen mukaelma Shakespeare in the Park -konseptista. Maagisessa kesäteatterikeitoksessa klassinen näytelmäteksti kohtaa nykypäivän!"
+      },
+      "info_url": {
+        "fi": "https://www.instagram.com/alppipuistoshakes/"
+      },
+      "name": {
+        "fi": "Alppipuisto Shakes: Myrsky – Ariel in Chains"
+      },
+      "location_extra_info": {
+        "fi": "Amfiteatteri"
+      },
+      "provider": {
+        "fi": "Alppipuisto Shakes"
+      },
+      "description": {
+        "fi": "<p>Uudenlaista kesäteatteria Alppipuiston amfissa:</p><p>Tämä on kutsu lumotulle saarelle – ilmanhenki Arielin johdolla.</p><p>Ariel in Chains on Shakespearen Myrsky-näytelmän kiihkeä tihentymä, jossa alistetut henkiolennot puhalletaan vihdoin tapahtumien keskiöön! Lumotun saaren henkiolentojen voiman avulla Prospero loihtii näytelmän, joka saa haaksirikkoutuneet kuninkaalliset katumaan tekemiään vääryyksiä.</p><p>Klassisen näytelmätekstin ja nykypäivän kohtaamisesta syntyy maaginen kesäteatterikeitos, jota hämmennetään yhdessä yleisön kanssa – kalliolaisella twistillä.</p><p>Alppipuisto Shakes on kalliolainen mukaelma amerikkalaisesta Shakespeare in the Park -konseptista. Monivuotisen hankkeen tavoitteena on luoda jokakesäinen perinne: yksi Shakespearen näytelmä, pääsymaksutta, Alppipuiston amfiteatterissa.</p><p>&nbsp;</p><p>&nbsp;</p><p>Näyttämöllä: Vilma Sippola, Miika Suonperä, Kheba Touray</p><p>Ohjaus: Hannes Mikkelsson</p><p>Alkuperäisteksti: William Shakespeare – The Tempest</p><p>Sovitus: Matti Rossin ja Paavo Cajanderin suomenkielisten käännösten pohjalta sovittanut Hannes Mikkelsson</p><p>Esitys- ja tekijänoikeuksia valvoo Näytelmäkulma – Nordic Drama Corner Oy</p><p>Tuotanto: Milla Jarko</p><p>Alppipuisto Shakes -konsepti: Hannes Mikkelsson ja Milla Jarko&nbsp;&nbsp;</p><p>Teosta ovat tukeneet: Helsingin kaupunki, Taiteen edistämiskeskus Uusimaa sekä Tanssiteatteri Raatikko</p><p>&nbsp;</p><p>ESITYKSET</p><p>29.7. / 30.7. / 31.7. / 1.8. klo 18.00.&nbsp;&nbsp;</p><p>Alppipuisto, amfiteatteri</p><p>&nbsp;</p><p>Vapaa pääsy, ei ennakkoilmoittautumista.</p><p>Esityksen kesto on noin yksi tunti.</p><p>&nbsp;</p><p>Esitys on suomenkielinen.</p><p>&nbsp;</p><p>Huom! Katsomo ei ole katettu, joten esitys peruuntuu sadesäällä.</p><p>Seuraa Alppipuisto Shakesia Instagramissa @alppipuistoshakes, niin pysyt ajan tasalla!</p>"
+      },
+      "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmbfa6nd4/",
+      "@context": "http://schema.org",
+      "@type": "Event/LinkedEvent"
+    },
+    {
+      "id": "helsinki:agmbfa6kb4",
+      "has_user_editable_resources": true,
+      "location": {
+        "@id": "https://api.hel.fi/linkedevents/v1/place/tprek:21355/"
+      },
+      "keywords": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p360/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p17654/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p2625/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p11918/"
+        }
+      ],
+      "registration": null,
+      "super_event": {
+        "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmbfa62zy/"
+      },
+      "event_status": "EventScheduled",
+      "type_id": "General",
+      "external_links": [
+        {
+          "name": "extlink_instagram",
+          "link": "https://www.instagram.com/alppipuistoshakes/",
+          "language": "fi"
+        }
+      ],
+      "offers": [
+        {
+          "is_free": true,
+          "offer_price_groups": [],
+          "info_url": {
+            "fi": ""
+          },
+          "price": null,
+          "description": null
+        }
+      ],
+      "data_source": "helsinki",
+      "publisher": "others",
+      "sub_events": [],
+      "images": [
+        {
+          "id": 156028,
+          "has_user_editable_resources": true,
+          "license": "cc_by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "created_time": "2025-07-16T09:09:28.945615Z",
+          "last_modified_time": "2025-07-16T09:14:41.824377Z",
+          "name": "AlppipuistosShakesMyrskyArielinChains.png",
+          "url": "https://api.hel.fi/linkedevents/media/images/AlppipuistosShakesMyrskyArielinChains_8dZMYZr.png",
+          "cropping": "221,0,1107,886",
+          "photographer_name": "Alppipuisto Shakes työryhmä",
+          "alt_text": "Kolme nuorta näyttelijää katsoo intensiivisesti kameraan yllään renessanssihenkiset valkoiset kaulukset. Heidän ilmeensä on vakavan enteilevä. Taustalla näkyy ulkoilmateatterin istuimia.",
+          "data_source": "helsinki",
+          "publisher": null,
+          "@id": "https://api.hel.fi/linkedevents/v1/image/156028/",
+          "@context": "http://schema.org",
+          "@type": "ImageObject"
+        }
+      ],
+      "videos": [],
+      "in_language": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/language/fi/"
+        }
+      ],
+      "audience": [],
+      "created_time": "2025-07-16T09:14:43.623501Z",
+      "last_modified_time": "2025-07-30T06:25:38.766081Z",
+      "date_published": null,
+      "start_time": "2025-07-30T15:00:00Z",
+      "end_time": "2025-07-30T16:00:00Z",
+      "custom_data": null,
+      "environmental_certificate": "",
+      "environment": "out",
+      "audience_min_age": null,
+      "audience_max_age": null,
+      "super_event_type": null,
+      "deleted": false,
+      "maximum_attendee_capacity": 30,
+      "minimum_attendee_capacity": null,
+      "enrolment_start_time": null,
+      "enrolment_end_time": null,
+      "local": false,
+      "replaced_by": null,
+      "provider_contact_info": null,
+      "short_description": {
+        "fi": "Kalliolainen mukaelma Shakespeare in the Park -konseptista. Maagisessa kesäteatterikeitoksessa klassinen näytelmäteksti kohtaa nykypäivän!"
+      },
+      "info_url": {
+        "fi": "https://www.instagram.com/alppipuistoshakes/"
+      },
+      "name": {
+        "fi": "Alppipuisto Shakes: Myrsky – Ariel in Chains"
+      },
+      "location_extra_info": {
+        "fi": "Amfiteatteri"
+      },
+      "provider": {
+        "fi": "Alppipuisto Shakes"
+      },
+      "description": {
+        "fi": "<p>Uudenlaista kesäteatteria Alppipuiston amfissa:</p><p>Tämä on kutsu lumotulle saarelle – ilmanhenki Arielin johdolla.</p><p>Ariel in Chains on Shakespearen Myrsky-näytelmän kiihkeä tihentymä, jossa alistetut henkiolennot puhalletaan vihdoin tapahtumien keskiöön! Lumotun saaren henkiolentojen voiman avulla Prospero loihtii näytelmän, joka saa haaksirikkoutuneet kuninkaalliset katumaan tekemiään vääryyksiä.</p><p>Klassisen näytelmätekstin ja nykypäivän kohtaamisesta syntyy maaginen kesäteatterikeitos, jota hämmennetään yhdessä yleisön kanssa – kalliolaisella twistillä.</p><p>Alppipuisto Shakes on kalliolainen mukaelma amerikkalaisesta Shakespeare in the Park -konseptista. Monivuotisen hankkeen tavoitteena on luoda jokakesäinen perinne: yksi Shakespearen näytelmä, pääsymaksutta, Alppipuiston amfiteatterissa.</p><p>&nbsp;</p><p>&nbsp;</p><p>Näyttämöllä: Vilma Sippola, Miika Suonperä, Kheba Touray</p><p>Ohjaus: Hannes Mikkelsson</p><p>Alkuperäisteksti: William Shakespeare – The Tempest</p><p>Sovitus: Matti Rossin ja Paavo Cajanderin suomenkielisten käännösten pohjalta sovittanut Hannes Mikkelsson</p><p>Esitys- ja tekijänoikeuksia valvoo Näytelmäkulma – Nordic Drama Corner Oy</p><p>Tuotanto: Milla Jarko</p><p>Alppipuisto Shakes -konsepti: Hannes Mikkelsson ja Milla Jarko&nbsp;&nbsp;</p><p>Teosta ovat tukeneet: Helsingin kaupunki, Taiteen edistämiskeskus Uusimaa sekä Tanssiteatteri Raatikko</p><p>&nbsp;</p><p>ESITYKSET</p><p>29.7. / 30.7. / 31.7. / 1.8. klo 18.00.&nbsp;&nbsp;</p><p>Alppipuisto, amfiteatteri</p><p>&nbsp;</p><p>Vapaa pääsy, ei ennakkoilmoittautumista.</p><p>Esityksen kesto on noin yksi tunti.</p><p>&nbsp;</p><p>Esitys on suomenkielinen.</p><p>&nbsp;</p><p>Huom! Katsomo ei ole katettu, joten esitys peruuntuu sadesäällä.</p><p>Seuraa Alppipuisto Shakesia Instagramissa @alppipuistoshakes, niin pysyt ajan tasalla!</p>"
+      },
+      "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmbfa6kb4/",
+      "@context": "http://schema.org",
+      "@type": "Event/LinkedEvent"
+    },
+    {
+      "id": "espoo_le:agmdod37ze",
+      "has_user_editable_resources": false,
+      "location": {
+        "@id": "https://api.hel.fi/linkedevents/v1/place/tprek:15321/"
+      },
+      "keywords": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p2787/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/espoo_le:aggh5gwkya/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/espoo_le:aggh5gwkz4/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p5121/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/espoo_le:aggh5gwkza/"
+        }
+      ],
+      "registration": null,
+      "super_event": null,
+      "event_status": "EventScheduled",
+      "type_id": "General",
+      "external_links": [],
+      "offers": [
+        {
+          "is_free": true,
+          "offer_price_groups": [],
+          "info_url": null,
+          "price": null,
+          "description": null
+        }
+      ],
+      "data_source": "espoo_le",
+      "publisher": "espoo:sito",
+      "sub_events": [],
+      "images": [],
+      "videos": [],
+      "in_language": [],
+      "audience": [],
+      "created_time": "2025-07-23T10:59:35.014978Z",
+      "last_modified_time": "2025-07-23T11:00:27.231500Z",
+      "date_published": null,
+      "start_time": "2025-07-29T05:00:00Z",
+      "end_time": "2025-08-17T13:00:00Z",
+      "custom_data": null,
+      "environmental_certificate": null,
+      "environment": null,
+      "audience_min_age": null,
+      "audience_max_age": null,
+      "super_event_type": null,
+      "deleted": false,
+      "maximum_attendee_capacity": null,
+      "minimum_attendee_capacity": null,
+      "enrolment_start_time": null,
+      "enrolment_end_time": null,
+      "local": false,
+      "replaced_by": null,
+      "provider_contact_info": null,
+      "short_description": {
+        "fi": "Lahja Kumpulan maalaukset ja runot ovat syntyneet luontokokemusten inspiroimana. "
+      },
+      "info_url": null,
+      "name": {
+        "fi": "Lahja Kumpula: Valon jälkiä - näyttely "
+      },
+      "location_extra_info": {
+        "fi": "Galleria Betoni"
+      },
+      "provider": null,
+      "description": {
+        "fi": "Lahja Kumpula: Valon jälkiä - näyttely Galleria Betonissa 29.7.-17.8.2025.<p><br></p><p>Valon jälkiä -näyttely kokoaa tunnelmia kevään ja kesän luonnosta. Lahja Kumpulan maalaukset ja runot ovat syntyneet luontokokemusten inspiroimana.&nbsp;</p><p>Teoksista on aistittavissa merellisiä ja metsäisiä teemoja, kuten purjeiden ja pilvien heijastuksia, kaarnan pintaa sekä veden ja valon liikettä.&nbsp;</p><p>Taiteilijan toiveena on, että näyttelyn maalaukset saisivat luoda ympärilleen toivoa ja iloa ja jättää katsojaan valon jäljen.</p>"
+      },
+      "@id": "https://api.hel.fi/linkedevents/v1/event/espoo_le:agmdod37ze/",
+      "@context": "http://schema.org",
+      "@type": "Event/LinkedEvent"
+    },
+    {
+      "id": "helsinki:agmdfsybme",
+      "has_user_editable_resources": true,
+      "location": {
+        "@id": "https://api.hel.fi/linkedevents/v1/place/tprek:57096/"
+      },
+      "keywords": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p2149/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p360/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p25338/"
+        }
+      ],
+      "registration": null,
+      "super_event": null,
+      "event_status": "EventScheduled",
+      "type_id": "General",
+      "external_links": [
+        {
+          "name": "extlink_facebook",
+          "link": "https://fb.me/e/36oEMWNj7",
+          "language": "fi"
+        }
+      ],
+      "offers": [
+        {
+          "is_free": false,
+          "offer_price_groups": [],
+          "info_url": {
+            "fi": ""
+          },
+          "price": {
+            "fi": "10 €"
+          },
+          "description": {
+            "fi": ""
+          }
+        }
+      ],
+      "data_source": "helsinki",
+      "publisher": "others",
+      "sub_events": [],
+      "images": [
+        {
+          "id": 154871,
+          "has_user_editable_resources": true,
+          "license": "cc_by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "created_time": "2025-06-16T18:46:37.291833Z",
+          "last_modified_time": "2025-06-16T18:50:49.390198Z",
+          "name": "Sinebrychoffin huvila kesä -25.jpg",
+          "url": "https://api.hel.fi/linkedevents/media/images/Sinebrychoffin_huvila_kes%C3%A4_-25_c5ebbQb.jpg",
+          "cropping": "382,0,1898,1516",
+          "photographer_name": "Mari Anthoni",
+          "alt_text": "Sinebrychoffin huvila",
+          "data_source": "helsinki",
+          "publisher": null,
+          "@id": "https://api.hel.fi/linkedevents/v1/image/154871/",
+          "@context": "http://schema.org",
+          "@type": "ImageObject"
+        }
+      ],
+      "videos": [],
+      "in_language": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/language/fi/"
+        }
+      ],
+      "audience": [],
+      "created_time": "2025-07-22T15:40:21.776891Z",
+      "last_modified_time": "2025-07-23T07:37:25.401638Z",
+      "date_published": null,
+      "start_time": "2025-07-27T09:00:00Z",
+      "end_time": "2025-07-27T11:00:00Z",
+      "custom_data": null,
+      "environmental_certificate": "",
+      "environment": "out",
+      "audience_min_age": 1,
+      "audience_max_age": 100,
+      "super_event_type": null,
+      "deleted": false,
+      "maximum_attendee_capacity": 100,
+      "minimum_attendee_capacity": 1,
+      "enrolment_start_time": null,
+      "enrolment_end_time": null,
+      "local": false,
+      "replaced_by": null,
+      "provider_contact_info": null,
+      "short_description": {
+        "fi": "Tutustutaan Mari Anthonin johdolla ruotsalais-suomalaiselta kulttuurikeskukselta Sinebrychoffin huvilan pihapiiriin kulkevan reitin upeaan kulttuuriympäristöön."
+      },
+      "info_url": {
+        "fi": "https://fb.me/e/36oEMWNj7"
+      },
+      "name": {
+        "fi": "Kiehtovaa historiaa, taidetta ja luonnon kauneutta- Opastettu retki Hanasaaresta Karhusaareen "
+      },
+      "location_extra_info": {
+        "fi": ""
+      },
+      "provider": {
+        "fi": "Manoris"
+      },
+      "description": {
+        "fi": "<p>Tutustutaan Mari Anthonin johdolla rauhallisesti kävellen Hanaholmenin ruotsalais-suomalaiselta kulttuurikeskukselta Sinebrychoffin huvilan pihapiiriin kulkevan reitin upeaan kulttuuriympäristöön ja kiehtovaan historiaan.</p><p>Kierroksella tutustutaan Hanaholmenin taidepuistoon, nautitaan arkkitehtuurista ja kauniista merimaisemista sekä kuullaan värikkäitä tarinoita mm. Hagalundin kartanonväestä, menneiden aikojen loisteliaasta huvilaelämästä sekä Ruotsin kuninkaallisten ja Suomen presidenttien vierailuista Hanasaaressa.</p><p>Omatoimisesti voi ennen tai jälkeen kierroksen nauttia Hanasaaren kahvilan ja ravintolan kiitetystä tarjonnasta ja tyylikkäistä tiloista. Karhusaaren viehättävässä Hevosmiehen talossa on avoinna Pro Karhusaaren ylläpitämä kahvila. Koivusaaren ja Keilaniemen metroasemat ovat lähellä.</p><p>&nbsp;</p><p>Lähtö Hanaholmenin kulttuurikeskuksen edestä, Hanasaarenranta 5.&nbsp;</p><p>27.7.2025</p><p>12.00-14.00</p><p>Kieli: Suomi</p><p>Ei ennakkoilmoittautumista, 10 €/hlö käteisellä, tai MobilePaylla.&nbsp;</p>"
+      },
+      "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmdfsybme/",
+      "@context": "http://schema.org",
+      "@type": "Event/LinkedEvent"
+    },
+    {
+      "id": "helsinki:agmb2o7azm",
+      "has_user_editable_resources": true,
+      "location": {
+        "@id": "https://api.hel.fi/linkedevents/v1/place/tprek:59763/"
+      },
+      "keywords": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p360/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p1808/"
+        }
+      ],
+      "registration": null,
+      "super_event": null,
+      "event_status": "EventScheduled",
+      "type_id": "General",
+      "external_links": [
+        {
+          "name": "extlink_facebook",
+          "link": "https://www.facebook.com/events/641527958284711/",
+          "language": "fi"
+        }
+      ],
+      "offers": [
+        {
+          "is_free": true,
+          "offer_price_groups": [],
+          "info_url": {
+            "fi": "",
+            "en": ""
+          },
+          "price": null,
+          "description": null
+        }
+      ],
+      "data_source": "helsinki",
+      "publisher": "others",
+      "sub_events": [],
+      "images": [
+        {
+          "id": 156088,
+          "has_user_editable_resources": true,
+          "license": "event_only",
+          "license_url": "",
+          "created_time": "2025-07-18T11:06:07.698719Z",
+          "last_modified_time": "2025-07-18T11:11:59.643137Z",
+          "name": "Clara Petrozzi ja Vallu Stubin",
+          "url": "https://api.hel.fi/linkedevents/media/images/AFEB66F7-EA81-4A6C-8819-E54B63A859FC.jpeg",
+          "cropping": "381,0,1899,1518",
+          "photographer_name": "Jordy Valderrama",
+          "alt_text": "Clara Petrozzi ja Vallu Stubin",
+          "data_source": "helsinki",
+          "publisher": null,
+          "@id": "https://api.hel.fi/linkedevents/v1/image/156088/",
+          "@context": "http://schema.org",
+          "@type": "ImageObject"
+        }
+      ],
+      "videos": [],
+      "in_language": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/language/fi/"
+        }
+      ],
+      "audience": [],
+      "created_time": "2025-07-18T11:12:00.223175Z",
+      "last_modified_time": "2025-07-22T06:20:16.607518Z",
+      "date_published": null,
+      "start_time": "2025-07-26T12:00:00Z",
+      "end_time": "2025-07-26T12:30:00Z",
+      "custom_data": null,
+      "environmental_certificate": "",
+      "environment": "out",
+      "audience_min_age": null,
+      "audience_max_age": null,
+      "super_event_type": null,
+      "deleted": false,
+      "maximum_attendee_capacity": 2,
+      "minimum_attendee_capacity": null,
+      "enrolment_start_time": null,
+      "enrolment_end_time": null,
+      "local": false,
+      "replaced_by": null,
+      "provider_contact_info": null,
+      "short_description": {
+        "fi": "Ilmainen taidetapahtuma puistossa luonnon äärellä -  sisältää elävää alttoviulumusiikkia ja tanssi-improvisaatiota.",
+        "en": "Peaceful music and beautiful dance improvisation in the park of Ala-Malmi"
+      },
+      "info_url": {
+        "fi": "https://sites.google.com/view/clara-petrozzi/home",
+        "en": "https://sites.google.com/view/clara-petrozzi/home"
+      },
+      "name": {
+        "fi": "Meditaatio, musiikkia ja tanssia puistossa",
+        "en": "Meditation, music and dance"
+      },
+      "location_extra_info": {
+        "fi": "",
+        "en": ""
+      },
+      "provider": {
+        "fi": "Clara Petrozzi",
+        "en": "Clara Petrozzi"
+      },
+      "description": {
+        "fi": "<p>Vallu Stubin, tanssi ja Clara Petrozzi, alttoviulu esittävät meditatiivisen musiikin ja rauhallisen tanssi-improvisoinnin ohjelman Ala-Malmin puistossa. Tule kokemaan luontoa, taidetta ja sisäistä rauhaa.&nbsp;</p>",
+        "en": "<p>Vallu Stubin, dance, and Clara Petrozzi, viola, perform meditative live music and movement in the beautiful park of Ala-Malmi in Helsinki.</p><p>Come and join us in a moment of peace, nature and art. Free entrance.</p>"
+      },
+      "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmb2o7azm/",
+      "@context": "http://schema.org",
+      "@type": "Event/LinkedEvent"
+    },
+    {
+      "id": "helsinki:agmbfa6guy",
+      "has_user_editable_resources": true,
+      "location": {
+        "@id": "https://api.hel.fi/linkedevents/v1/place/tprek:21355/"
+      },
+      "keywords": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p360/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p17654/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p2625/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p11918/"
+        }
+      ],
+      "registration": null,
+      "super_event": {
+        "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmbfa62zy/"
+      },
+      "event_status": "EventScheduled",
+      "type_id": "General",
+      "external_links": [
+        {
+          "name": "extlink_instagram",
+          "link": "https://www.instagram.com/alppipuistoshakes/",
+          "language": "fi"
+        }
+      ],
+      "offers": [
+        {
+          "is_free": true,
+          "offer_price_groups": [],
+          "info_url": {
+            "fi": ""
+          },
+          "price": null,
+          "description": null
+        }
+      ],
+      "data_source": "helsinki",
+      "publisher": "others",
+      "sub_events": [],
+      "images": [
+        {
+          "id": 156028,
+          "has_user_editable_resources": true,
+          "license": "cc_by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "created_time": "2025-07-16T09:09:28.945615Z",
+          "last_modified_time": "2025-07-16T09:14:41.824377Z",
+          "name": "AlppipuistosShakesMyrskyArielinChains.png",
+          "url": "https://api.hel.fi/linkedevents/media/images/AlppipuistosShakesMyrskyArielinChains_8dZMYZr.png",
+          "cropping": "221,0,1107,886",
+          "photographer_name": "Alppipuisto Shakes työryhmä",
+          "alt_text": "Kolme nuorta näyttelijää katsoo intensiivisesti kameraan yllään renessanssihenkiset valkoiset kaulukset. Heidän ilmeensä on vakavan enteilevä. Taustalla näkyy ulkoilmateatterin istuimia.",
+          "data_source": "helsinki",
+          "publisher": null,
+          "@id": "https://api.hel.fi/linkedevents/v1/image/156028/",
+          "@context": "http://schema.org",
+          "@type": "ImageObject"
+        }
+      ],
+      "videos": [],
+      "in_language": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/language/fi/"
+        }
+      ],
+      "audience": [],
+      "created_time": "2025-07-16T09:14:42.794839Z",
+      "last_modified_time": "2025-07-21T11:33:40.079487Z",
+      "date_published": null,
+      "start_time": "2025-07-29T15:00:00Z",
+      "end_time": "2025-07-29T16:00:00Z",
+      "custom_data": null,
+      "environmental_certificate": "",
+      "environment": "out",
+      "audience_min_age": null,
+      "audience_max_age": null,
+      "super_event_type": null,
+      "deleted": false,
+      "maximum_attendee_capacity": 30,
+      "minimum_attendee_capacity": null,
+      "enrolment_start_time": null,
+      "enrolment_end_time": null,
+      "local": false,
+      "replaced_by": null,
+      "provider_contact_info": null,
+      "short_description": {
+        "fi": "Kalliolainen mukaelma Shakespeare in the Park -konseptista. Maagisessa kesäteatterikeitoksessa klassinen näytelmäteksti kohtaa nykypäivän!"
+      },
+      "info_url": {
+        "fi": "https://www.instagram.com/alppipuistoshakes/"
+      },
+      "name": {
+        "fi": "Alppipuisto Shakes: Myrsky – Ariel in Chains"
+      },
+      "location_extra_info": {
+        "fi": "Amfiteatteri"
+      },
+      "provider": {
+        "fi": "Alppipuisto Shakes"
+      },
+      "description": {
+        "fi": "<p>Uudenlaista kesäteatteria Alppipuiston amfissa:</p><p>Tämä on kutsu lumotulle saarelle – ilmanhenki Arielin johdolla.</p><p>Ariel in Chains on Shakespearen Myrsky-näytelmän kiihkeä tihentymä, jossa alistetut henkiolennot puhalletaan vihdoin tapahtumien keskiöön! Lumotun saaren henkiolentojen voiman avulla Prospero loihtii näytelmän, joka saa haaksirikkoutuneet kuninkaalliset katumaan tekemiään vääryyksiä.</p><p>Klassisen näytelmätekstin ja nykypäivän kohtaamisesta syntyy maaginen kesäteatterikeitos, jota hämmennetään yhdessä yleisön kanssa – kalliolaisella twistillä.</p><p>Alppipuisto Shakes on kalliolainen mukaelma amerikkalaisesta Shakespeare in the Park -konseptista. Monivuotisen hankkeen tavoitteena on luoda jokakesäinen perinne: yksi Shakespearen näytelmä, pääsymaksutta, Alppipuiston amfiteatterissa.</p><p><br>Näyttämöllä: Vilma Sippola, Miika Suonperä, Kheba Touray</p><p>Ohjaus: Hannes Mikkelsson</p><p>Alkuperäisteksti: William Shakespeare – The Tempest</p><p>Sovitus: Matti Rossin ja Paavo Cajanderin suomenkielisten käännösten pohjalta sovittanut Hannes Mikkelsson</p><p>Esitys- ja tekijänoikeuksia valvoo Näytelmäkulma – Nordic Drama Corner Oy</p><p>Tuotanto: Milla Jarko</p><p>Alppipuisto Shakes -konsepti: Hannes Mikkelsson ja Milla Jarko&nbsp;&nbsp;</p><p>Teosta ovat tukeneet: Helsingin kaupunki, Taiteen edistämiskeskus Uusimaa sekä Tanssiteatteri Raatikko</p><p>&nbsp;</p><p>Alppipuisto, amfiteatteri<br><br>Esitykset:&nbsp;</p><p>29.7. &nbsp;/ 30.7. &nbsp;/ 31.7. / 1.8. klo 18.00.&nbsp;</p><p>Alppipuisto, amfiteatteri</p><p>&nbsp;</p><p>Vapaa pääsy, ei ennakkoilmoittautumista.<br>Kesto ja sisältösuositukset tarkentuvat myöhemmin<br>&nbsp;</p><p>Esitys on suomenkielinen<br><br>Huom! Katsomo ei ole katettu, joten esitys peruuntuu sadesäällä</p><p>Seuraa Alppipuisto Shakesia Instagramissa @alppipuistoshakes, niin pysyt ajan tasalla!</p>"
+      },
+      "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:agmbfa6guy/",
+      "@context": "http://schema.org",
+      "@type": "Event/LinkedEvent"
+    },
+    {
+      "id": "helsinki:aglwhweg64",
+      "has_user_editable_resources": true,
+      "location": {
+        "@id": "https://api.hel.fi/linkedevents/v1/place/tprek:322/"
+      },
+      "keywords": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p360/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p2625/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p316/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p8105/"
+        }
+      ],
+      "registration": null,
+      "super_event": null,
+      "event_status": "EventRescheduled",
+      "type_id": "General",
+      "external_links": [
+        {
+          "name": "extlink_facebook",
+          "link": "https://www.facebook.com/vahatupa/",
+          "language": "fi"
+        },
+        {
+          "name": "extlink_instagram",
+          "link": "https://www.instagram.com/leikkipuistovahatupa",
+          "language": "fi"
+        }
+      ],
+      "offers": [
+        {
+          "is_free": true,
+          "offer_price_groups": [],
+          "info_url": {
+            "fi": ""
+          },
+          "price": null,
+          "description": null
+        }
+      ],
+      "data_source": "helsinki",
+      "publisher": "ahjo:u42030010",
+      "sub_events": [],
+      "images": [
+        {
+          "id": 154763,
+          "has_user_editable_resources": true,
+          "license": "cc_by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "created_time": "2025-06-12T11:12:08.164498Z",
+          "last_modified_time": "2025-06-12T11:13:43.560273Z",
+          "name": "VNs1sI5z.jpeg",
+          "url": "https://api.hel.fi/linkedevents/media/images/VNs1sI5z.jpeg",
+          "cropping": "378,0,1902,1523",
+          "photographer_name": "",
+          "alt_text": "Sirkus rafla",
+          "data_source": "helsinki",
+          "publisher": "ahjo:u42030010",
+          "@id": "https://api.hel.fi/linkedevents/v1/image/154763/",
+          "@context": "http://schema.org",
+          "@type": "ImageObject"
+        }
+      ],
+      "videos": [],
+      "in_language": [],
+      "audience": [
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p16485/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p20513/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p4354/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p13050/"
+        },
+        {
+          "@id": "https://api.hel.fi/linkedevents/v1/keyword/yso:p5590/"
+        }
+      ],
+      "created_time": "2025-06-12T11:13:44.191693Z",
+      "last_modified_time": "2025-07-21T08:37:55.174441Z",
+      "date_published": null,
+      "start_time": "2025-07-23T08:30:00Z",
+      "end_time": "2025-07-23T08:50:00Z",
+      "custom_data": null,
+      "environmental_certificate": "",
+      "environment": "in",
+      "audience_min_age": null,
+      "audience_max_age": null,
+      "super_event_type": null,
+      "deleted": false,
+      "maximum_attendee_capacity": 0,
+      "minimum_attendee_capacity": null,
+      "enrolment_start_time": null,
+      "enrolment_end_time": null,
+      "local": false,
+      "replaced_by": null,
+      "provider_contact_info": null,
+      "short_description": {
+        "fi": "Tule mukaan kokemaan lämminhenkinen, hauska ja yllätyksellinen sirkuselämys. Akrobatiaa, jongleerausta, huumoria ja iloa koko perheelle.\nMaksuton esitys."
+      },
+      "info_url": {
+        "fi": "https://www.hel.fi/varhaiskasvatus/fi/leikkipuistotjaperhetalot/vahatupa/lapsiperheet/"
+      },
+      "name": {
+        "fi": "Nykysirkusesitys RAFLA"
+      },
+      "location_extra_info": {
+        "fi": ""
+      },
+      "provider": {
+        "fi": ""
+      },
+      "description": {
+        "fi": "<p>Nykysirkusesitys Rafla.</p><p>Tule mukaan kokemaan lämminhenkinen, hauska ja yllätyksellinen sirkuselämys. Akrobatiaa, jongleerausta, huumoria ja iloa koko perheelle.<br>Maksuton esitys.</p><p>&nbsp;</p>"
+      },
+      "@id": "https://api.hel.fi/linkedevents/v1/event/helsinki:aglwhweg64/",
+      "@context": "http://schema.org",
+      "@type": "Event/LinkedEvent"
+    }
+  ]
+}

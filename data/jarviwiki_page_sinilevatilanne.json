@@ -1,0 +1,34 @@
+{
+  "continue": {
+    "rvcontinue": "20250731130200|1126937",
+    "continue": "||"
+  },
+  "warnings": {
+    "main": {
+      "*": "Subscribe to the mediawiki-api-announce mailing list at <https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/> for notice of API deprecations and breaking changes."
+    },
+    "revisions": {
+      "*": "Because \"rvslots\" was not specified, a legacy format has been used for the output. This format is deprecated, and in the future the new format will always be used."
+    }
+  },
+  "query": {
+    "pages": {
+      "263628": {
+        "pageid": 263628,
+        "ns": 0,
+        "title": "Sinilevätilanne",
+        "revisions": [
+          {
+            "revid": 1127159,
+            "parentid": 1126937,
+            "user": "Molindho",
+            "timestamp": "2025-07-31T13:51:14Z",
+            "contentformat": "text/x-wiki",
+            "contentmodel": "wikitext",
+            "*": "__NOTOC__{{#set: Excerpt_fi=Silmämääräisesti tehtävä sinilevätilanteen arviointi on helpoimpia vesien tilaan liittyviä havaintoja, joita kuka tahansa voi tehdä. Sinilevän tunnistus ja määrän arviointi onnistuu keneltä tahansa yksinkertaisten ohjeiden avulla.}}{{Valtakunnallinen sinileväseuranta/Valikko}}\n<onlyinclude>{{JwHighlight\n|1=Sinilevätilanne nyt\n|2=<div style=\"border: 1px solid var(--jw-color-thinline);\"><div style=\"height: 666px;\">{{#widget:Ol10AnyObsMap|obsQuery=[[ObsCode::alg]]|days=7|height=100%|base=mmlTausta|zoom=5|obstypebar=no|lat=65|pointradius=5}}</div>{{Karttojen ohje}}</div>\n|3=<h3>Sinilevähavainnot vähentyneet viime viikosta</h3>\n|4=<p>Kartalla näkyy korkeintaan 7 päivän ikäisiä havaintoja.</p>\n<h4>Sinilevätilanne</h4>\n<p>{{MapCircle|bg=#308fb3|border=#575756|text=Ei sinilevää}}<br />\n{{MapCircle|bg=#8db335|border=#575756|text=Hieman sinilevää}}<br />\n{{MapCircle|bg=#f1cb00|border=#575756|text=Runsaasti sinilevää}}<br />\n{{MapCircle|bg=#ce0000|border=#575756|text=Erittäin runsaasti sinilevää}}</p>\n<h4>Havaintopaikan ylläpitäjä</h4>\n<p>Järvi-meriwikissä on havaintoja sinilevätilanteesta sekä kansalaisilta että valtakunnallisesta sinileväseurannasta. Kaikki seurannan havainnot tallennetaan asiantuntijan ylläpitämälle havaintopaikalle.</p>\n{{MapCircle|bg=#ffffff|border=#b34733|text={{int:Jw-Viranomainen}}}}<br />\n{{MapCircle|bg=#ffffff|border=#F3A44C|text={{int:Jw-Asiantuntija}}}}<br />\n{{MapCircle|bg=#ffffff|border=#575756|text={{int:Jw-Kokenut käyttäjä}}}}<br />\n{{MapCircle|bg=#ffffff|border=#e4e3de|text={{int:Jw-Käyttäjä}}}}<br />\n<br />\n|5=[https://www.sttinfo.fi/tiedote/71325325/sinilevahavainnot-ovat-vahentyneet-kuluvalla-viikolla?publisherId=69819243&lang=fi Valtakunnallinen sinileväkatsaus 31.7.2025 (sttinfo.fi)]\n}}</onlyinclude>\n\n==Ryhdy havainnoitsijaksi==\nSinilevätilanteen silmämääräistä arviointia tehdään neliportaisella asteikolla: Ei sinilevää (0), Hieman sinilevää (1), Runsaasti sinilevää (2) ja Erittäin runsaasti sinilevää (3). Perusta itsellesi oma havaintopaikka tai tallenna yksittäisiä sinilevähavaintoja esimerkiksi uimarannoilta. Havainnoista on hyötyä muille veistön käyttäjille ja asiantuntijoille, jotka laativat sinileväkatsauksia osana valtakunnallista sinileväseurantaa.\n\n==Uusimmat kuvia sisältävät havainnot sinilevätilanteesta==\n{{#ask: [[Havainto::+]][[Seuranta::!Testiseuranta]][[ObsCode::alg]][[Image::+]]|mainlabel=- |?Päivämäärä#ISO |?Display_{{int:Lang}} |?Image#- |?SiteID#- |?Ylläpito#- |intro=<div class=\"row row-eq-height d-flex jw-card-columns\"> |outro=</div> |format=template |manysep=, |template=Ask/UudetHavainnotCols3|sort=Päivämäärä |order=descending |limit={{{Limit|6}}} |searchlabel= }}\n{{JwHighlightFooter|1=[https://www.jarviwiki.fi/havaintolahetti Tallenna oma havaintosi Havaintolähetillä]}}\n\n==Katso myös==\n===Itämeri-sanakirja===\n* [[Sinilevät]]\n* [[Sinilevämyrkyt]]\n* [[Sinileväkukinta]]\n\n===Ohjeita===\n* [https://www.jarviwiki.fi/images/4/4a/Sinilevainfo.pdf Tietoisku sinilevistä (pdf)] (Syke, STM, Valvira, THL, Evira, 2017)\n* [[Järviwiki:Ohje/Näin teet havainnot/Sinilevätilanne|Näin teet sinilevähavainnon]]\n* [http://www.ymparisto.fi/download/noname/%7B5C8EBFEC-7948-44BF-AF2E-7B1C891A1A9E%7D/110141 Näin teet sinilevähavainnon -juliste (pdf)] (Syke)\n\n==Aiheesta muualla== <!--T:13-->\n* Valvira / Uimavesi: http://www.valvira.fi/ymparistoterveys/terveydensuojelu/uimavesi\n* Terveyden ja hyvinvoinnin laitos (THL) / Sinilevät: https://www.thl.fi/fi/web/ymparistoterveys/vesi/uimarantavesi/sinilevat-eli-sinibakteerit\n* Terveyden ja hyvinvoinnin laitos (THL) / Uimarantavesi: http://www.thl.fi/fi/web/ymparistoterveys/vesi/uimarantavesi\n* THL:n yhteyshenkilöt/ Vesiepidemiat: https://www.thl.fi/fi/web/ymparistoterveys/vesi/vesiepidemiat\n* Myrkytystietokeskus: http://www.hus.fi/sairaanhoito/sairaanhoitopalvelut/myrkytystietokeskus/Sivut/Sinileva.aspx\n* Lemmikkieläimet, katso esim. http://www.reviiri.info/fi/node/46\n\t\n[[Luokka:Havaintotyyppi]]"
+          }
+        ]
+      }
+    }
+  }
+}

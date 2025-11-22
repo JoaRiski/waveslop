@@ -7,6 +7,10 @@ class SykeGeoserverClient(BaseClient):
     """
     Client for SYKE Geoserver (Satellite interpretations, Open Spatial Data).
     Supports WMS and WFS requests.
+
+    NOTE: The endpoint `https://rajapinnat.ymparisto.fi/geoserver/` is currently returning 404.
+    Verification of the correct Geoserver URL is pending.
+    Probing common paths (ows, wms, api/geoserver) failed (Nov 2025).
     """
 
     BASE_URL = "https://rajapinnat.ymparisto.fi/geoserver/"
